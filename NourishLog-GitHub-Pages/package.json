@@ -1,0 +1,10 @@
+{
+  "name": "nourishlog-pwa",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "check": "node --check app.js && node --check nutrition.js && node --check db.js && node --check food-api.js && node --check activity-import.js && node --check service-worker.js"
+  }
+}
